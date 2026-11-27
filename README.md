@@ -15,3 +15,7 @@ Aquí se publican las versiones de **DiteDock**. Descarga la más reciente en
 DiteDock se actualiza solo: al iniciar revisa este repositorio y te avisa cuando hay una versión nueva.
 
 > Windows puede mostrar "editor desconocido" mientras el ejecutable no esté firmado.
+
+## Términos de uso
+
+DiteDock es gratuito y de código cerrado. Consulta los [términos de uso y privacidad](LICENSE.md).
